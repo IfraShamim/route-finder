@@ -1,0 +1,29 @@
+[
+  {
+    "Route#": "Route # 01",
+    "PickupPoints": "SULTANABAD / BATH ISLAND / CANTT",
+    "Coordinator1": "IMRAN ABID SIDDIQUI - 0307-3332389",
+    "Coordinator2": "ILYAS - 0345-8681635"
+
+  },
+  {
+    "Route#": "Route # 02",
+    "PickupPoints": "KEMARI / CLIFTON / PH # 02 EXT.",
+    "Coordinator1": "SHAKEEL - 0307-3332389"
+  },
+   {
+    "Route#": "Route # 03",
+    "PickupPoints": "DHA PH # 07 EXT. / PH # 06",
+    "Coordinator1": "RAZA HYDER - 0324-3800168"
+  },
+   {
+    "Route#": "Route # 04",
+    "PickupPoints": "AZAM BASTI /MAHMOODABAD",
+    "Coordinator1": "AJMAIR - +92 349 0274939"
+  },
+   {
+    "Route#": "Route # 05",
+    "PickupPoints": "AGRA TAJ / PAKISTAN CHOWK",
+    "Coordinator1": "IDREES - 0300-2302116"
+  }
+]
