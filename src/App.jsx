@@ -24,7 +24,7 @@ export default function App() {
   return (
     <div className="app">
       <header>
-        <h1>🚌 Route Finder</h1>
+        <h1>Route Finder</h1>
         <p>Search by Route Number, Name, Stop, or Coordinator</p>
       </header>
 
